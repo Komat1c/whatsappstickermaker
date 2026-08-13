@@ -19,3 +19,16 @@ index d01bcb9..09bffcc 100644
      maven { url "https://jitpack.io" }
  
  }
+diff --git a/node_modules/react-native-wa-stickers-animated/android/src/main/java/com/jobeso/RNWhatsAppStickers/RNWhatsAppStickersModule.java b/node_modules/react-native-wa-stickers-animated/android/src/main/java/com/jobeso/RNWhatsAppStickers/RNWhatsAppStickersModule.java
+index b7d8b1f..432bc9e 100644
+--- a/node_modules/react-native-wa-stickers-animated/android/src/main/java/com/jobeso/RNWhatsAppStickers/RNWhatsAppStickersModule.java
++++ b/node_modules/react-native-wa-stickers-animated/android/src/main/java/com/jobeso/RNWhatsAppStickers/RNWhatsAppStickersModule.java
+@@ -169,7 +169,7 @@ public class RNWhatsAppStickersModule extends ReactContextBaseJavaModule impleme
+             String STATUS_VALUE = "status_value";
+             
+             // WritableMap map = Arguments.createMap(); 
+-            WritableMap map = new Arguments().createMap(); 
++            WritableMap map = Arguments.createMap(); 
+             
+ 
+             String status_message = null;
