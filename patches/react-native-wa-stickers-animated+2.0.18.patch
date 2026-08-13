@@ -1,0 +1,21 @@
+diff --git a/node_modules/react-native-wa-stickers-animated/android/build.gradle b/node_modules/react-native-wa-stickers-animated/android/build.gradle
+index d01bcb9..09bffcc 100644
+--- a/node_modules/react-native-wa-stickers-animated/android/build.gradle
++++ b/node_modules/react-native-wa-stickers-animated/android/build.gradle
+@@ -2,7 +2,7 @@ apply plugin: 'com.android.library'
+ 
+ buildscript {
+     repositories {
+-        jcenter()
++        mavenCentral()
+     }
+ 
+     dependencies {
+@@ -43,7 +43,6 @@ android {
+ repositories {
+     mavenCentral()
+     mavenLocal()
+-    jcenter()
+     maven { url "https://jitpack.io" }
+ 
+ }

@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import { StyleSheet, Text, View, TouchableOpacity, ScrollView, Alert, ActivityIndicator, Image } from 'react-native';
+import { StyleSheet, Text, View, TouchableOpacity, ScrollView, Alert, ActivityIndicator, Image, Platform } from 'react-native';
 import * as DocumentPicker from 'expo-document-picker';
 import * as FileSystem from 'expo-file-system';
 import { unzip } from 'react-native-zip-archive';
@@ -82,6 +82,11 @@ export default function App() {
 
   const addPackToWhatsApp = async (pack: any) => {
     try {
+      if (Platform.OS === 'web') {
+        Alert.alert('Web Preview', 'WhatsApp integration is only available on Android. This is just a UI preview!');
+        return;
+      }
+
       const isAvailable = await RNWhatsAppStickers.isWhatsAppAvailable();
       if (!isAvailable) {
         Alert.alert('WhatsApp not installed', 'Please install WhatsApp first.');
