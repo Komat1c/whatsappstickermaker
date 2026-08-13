@@ -31,6 +31,9 @@ jobs:
     - name: Install dependencies
       run: npm ci || npm install
 
+    - name: Apply patches
+      run: npx patch-package
+
     - name: Expo Prebuild (Generate Android project)
       run: npx expo prebuild --platform android --clean
 

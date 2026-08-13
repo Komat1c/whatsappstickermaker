@@ -31,7 +31,6 @@
     "react-native-screens": "~4.26.0",
     "react-native-wa-stickers-animated": "^2.0.18",
     "react-native-web": "~0.21.0",
-    "react-native-whatsapp-stickers": "^2.0.3",
     "react-native-worklets": "0.10.1",
     "react-native-zip-archive": "^9.0.2"
   },
